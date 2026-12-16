@@ -1,0 +1,20 @@
+{
+  "id": "my_avatar",
+  "SOURCE": { "model": "./model.bbmodel" },
+  "OUT": "./dist/my_avatar",
+  "metadata": { "name": "My Avatar" },
+  "BONE_RENAME": {
+    "root": "Root",
+    "arm_l": "LeftArm",
+    "arm_r": "RightArm",
+    "LeftItemPivot": "LeftHandLocator",
+    "RightItemPivot": "RightHandLocator"
+  },
+  "STATE_MAP": [
+    { "src": "idling", "name": "idle", "loop": true },
+    { "src": "walking", "name": "walk", "loop": true },
+    { "src": "wave", "name": "wave", "loop": false }
+  ],
+  "EXTRA": ["wave"],
+  "properties": { "extra_animation": { "wave": "挥手" } }
+}
